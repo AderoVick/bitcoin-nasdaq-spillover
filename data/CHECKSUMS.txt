@@ -1,0 +1,4 @@
+# SHA-256 of the raw rows used in the study (1 February 2015 to 24 December 2026 for NDX and 25 December 2026 for BTC),
+# as computed by spillover.data.window_sha256. Files downloaded from FRED on 28 December 2026.
+dbbe64ab571854737505a052bce095a60431d69377e5cdda7307d735a92e5266 CBBTCUSD.csv
+5969c0519bdcc120724db36197cadc4d4943769f39a8d8fe437cf0e0fb5961e9 NASDAQ100.csv

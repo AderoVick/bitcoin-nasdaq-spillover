@@ -1,0 +1,12 @@
+# Raw data are copyrighted by Coinbase and Nasdaq, Inc.: download with analysis/get_data.py
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Word lock files
+~$*

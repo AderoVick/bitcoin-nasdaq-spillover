@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Connected but not leading: volatility spillovers between Bitcoin and the NASDAQ-100 from 2015 to the spot-ETF era"
+type: software
+authors:
+  - family-names: Adero
+    given-names: Victor Odhiambo
+    affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0004-9707-9954"
+repository-code: "https://github.com/AderoVick/bitcoin-nasdaq-spillover"
+version: 1.0.0
+date-released: 2026-12-28
+license: MIT
+keywords:
+  - Bitcoin
+  - NASDAQ-100
+  - volatility spillover
+  - DCC-GARCH
+  - causality in variance
+  - Diebold-Yilmaz
+preferred-citation:
+  type: unpublished
+  title: "Connected but not leading: volatility spillovers between Bitcoin and the NASDAQ-100 from 2015 to the spot-ETF era"
+  authors:
+    - family-names: Adero
+      given-names: Victor Odhiambo
+      affiliation: "Independent researcher"
+      orcid: "https://orcid.org/0009-0004-9707-9954"
+  year: 2026
+  url: "https://aderovick.github.io/bitcoin-nasdaq-spillover/"
+  notes: "Research preprint"
