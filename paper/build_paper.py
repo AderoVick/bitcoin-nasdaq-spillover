@@ -17,6 +17,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.shared import Cm, Pt, RGBColor
 
 from references import REFS
@@ -306,7 +307,19 @@ p.alignment = WD_ALIGN_PARAGRAPH.CENTER
 runs(p, TITLE[0].upper() + TITLE[1:])
 para("Victor Odhiambo Adero", align="center", after=0, bold=True)
 para("Independent researcher · Research preprint · 28 December 2026", align="center", size=10, after=0)
-para("Correspondence via https://aderovick.github.io/contact/", align="center", size=10, after=12)
+contact = para("", align="center", size=10, after=12)
+for label, url in (("https://doi.org/10.5281/zenodo.25709029", "https://doi.org/10.5281/zenodo.25709029"),
+                   ("Contact the author", "https://aderovick.github.io/contact/")):
+    if contact.text:
+        contact.add_run("    ·    ").font.size = Pt(10)
+    link = OxmlElement("w:hyperlink")
+    link.set(qn("r:id"), contact.part.relate_to(url, RT.HYPERLINK, is_external=True))
+    run = contact.add_run(label)
+    run.font.size = Pt(10)
+    run.font.color.rgb = RGBColor.from_string("204766")
+    run.underline = True
+    link.append(run._r)
+    contact._p.append(link)
 
 para("**Abstract**", align="left", after=2)
 para(

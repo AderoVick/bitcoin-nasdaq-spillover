@@ -6,7 +6,7 @@ pandemic boom, the 2022–2023 downturn and the spot-ETF period.
 
 **Research preprint** · [Victor Odhiambo Adero](https://orcid.org/0009-0004-9707-9954) · Independent researcher · 28 December 2026
 
-[Read the paper](paper/manuscript.pdf) · [Contact the author](https://aderovick.github.io/contact/)
+[Read the paper](paper/manuscript.pdf) · [Zenodo DOI 10.5281/zenodo.25709029](https://doi.org/10.5281/zenodo.25709029) · [Contact the author](https://aderovick.github.io/contact/)
 
 This is an independent research preprint. AI assistants helped with the code, drafting and review. It has not undergone journal peer review.
 

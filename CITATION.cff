@@ -27,5 +27,6 @@ preferred-citation:
       affiliation: "Independent researcher"
       orcid: "https://orcid.org/0009-0004-9707-9954"
   year: 2026
+  doi: "10.5281/zenodo.25709029"
   url: "https://aderovick.github.io/bitcoin-nasdaq-spillover/"
   notes: "Research preprint"
