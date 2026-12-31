@@ -6,7 +6,7 @@ pandemic boom, the 2022–2023 downturn and the spot-ETF period.
 
 **Research preprint** · [Victor Odhiambo Adero](https://orcid.org/0009-0004-9707-9954) · Independent researcher · 28 December 2026
 
-[Read the paper](paper/manuscript.pdf) · [Zenodo DOI 10.5281/zenodo.25709029](https://doi.org/10.5281/zenodo.25709029) · [Contact the author](https://aderovick.github.io/contact/)
+[Read the paper](paper/manuscript.pdf) · [Zenodo DOI 10.5281/zenodo.25709029](https://doi.org/10.5281/zenodo.25709029) · [Download BibTeX](https://aderovick.github.io/bitcoin-nasdaq-spillover/citation.bib) · [Contact the author](https://aderovick.github.io/contact/)
 
 This is an independent research preprint. AI assistants helped with the code, drafting and review. It has not undergone journal peer review.
 
@@ -105,6 +105,21 @@ results/    results.json and derived CSV files
 figures/    the four figures of the paper
 paper/      manuscript builder, reference list, manuscript (DOCX, PDF)
 ```
+
+## Cite the preprint
+
+```bibtex
+@unpublished{adero2026bitcoin,
+  author = {Adero, Victor Odhiambo},
+  title  = {Connected but not leading: volatility spillovers between {Bitcoin} and the {NASDAQ-100} from 2015 to the spot-{ETF} era},
+  year   = {2026},
+  note   = {Research preprint, 28 December 2026},
+  doi    = {10.5281/zenodo.25709029},
+  url    = {https://aderovick.github.io/bitcoin-nasdaq-spillover/}
+}
+```
+
+[GitHub citation](CITATION.cff) · [Zenodo archive](https://zenodo.org/records/25709029)
 
 ## Licence
 
